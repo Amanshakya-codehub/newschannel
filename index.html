@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    footer {
+      background: #4134f0;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- Navbar -->
+<header class="bg-white shadow sticky top-0 z-50">
+  <div class="flex items-center justify-between px-6 py-3">
+    <div class="flex items-center gap-4">
+      <span class="text-2xl cursor-pointer">☰</span>
+      <span class="text-xl">🔍</span>
+    </div>
+
+    <h1 class="text-2xl font-bold">INDIA TV</h1>
+
+    <button class="bg-red-600 text-white px-3 py-1 text-sm rounded">
+      LIVE TV
+    </button>
+  </div>
+
+  <!-- Menu -->
+  <nav class="bg-blue-900 text-white px-6 py-2 flex gap-6 text-sm overflow-x-auto">
+    <a href="#" class="border-b-2 border-white pb-1">Home</a>
+    <a href="#">Videos</a>
+    <a href="#">India</a>
+    <a href="#">IPL 2026</a>
+    <a href="#">World</a>
+    <a href="#">Sports</a>
+    <a href="#">Tech</a>
+  </nav>
+
+  <!-- Trending -->
+  <div class="bg-gray-200 px-6 py-2 text-sm flex gap-4 overflow-x-auto">
+    <span class="font-semibold text-orange-600">Trending ></span>
+    <span>Dubai</span>
+    <span>Stock Market</span>
+    <span>US Intel Alert</span>
+  </div>
+</header>
+
+<!-- Ad Banner -->
+<div class="p-6">
+  <div class="bg-gray-300 h-24 flex items-center justify-center rounded">
+    Advertisement
+  </div>
+</div>
+
+<!-- Main Layout -->
+<main class="px-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+
+  <!-- News Cards -->
+  <div class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+    <!-- Card 1 -->
+    <a href="https://www.ndtv.com/india-news/vijay-pours-cold-water-on-speculation-says-tvk-will-go-solo-in-polls-11235316?pfrom=home-ndtvelex_" target="_blank">
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2rgEBL1FjFn6TYclGqveFIxyFJB98yhnF2gvFXOWzNacOZ3yc3XR2ovvSJckUo8JAiYxE7_3f6SxEessO1ucwanukfXCii1h-wQMuORI&s=10" alt="">
+        <div class="p-4">
+          <h3 class="font-bold mb-2">Political Update</h3>
+          <p class="text-sm text-gray-600">
+           PM Modi praises retiring Rajya Sabha members...
+          </p>
+        </div>
+      </div>
+    </a>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <img src="https://images.indianexpress.com/2026/03/rohit-sharma-ap.jpg?w=1200 alt="">
+      <div class="p-4">
+        <h3 class="font-bold mb-2">Sports News</h3>
+        <p class="text-sm text-gray-600">
+          "Expecting A Great Season From Virat Kohli": AB De Villiers Ahead Of IPL 2026
+        </p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <img src="https://c.ndtvimg.com/2026-03/88ik4ock_nasa_625x300_19_March_26.jpeg" alt="">
+      <div class="p-4">
+        <h3 class="font-bold mb-2">Science</h3>
+        <p class="text-sm text-gray-600">
+          NASA Rover Uncovers 4-Billion-Year-Old Buried River Delta On Mars
+        </p>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+      <img src="https://c.ndtvimg.com/2026-03/bcjjh828_dhurandhar-2_625x300_19_March_26.jpeg" alt="">
+      <div class="p-4">
+        <h3 class="font-bold mb-2">Entertainment</h3>
+        <p class="text-sm text-gray-600">
+          Dhurandhar 2 Review: Ranveer Singh Goes To Karachi
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Right Side Videos -->
+  <div class="bg-white p-4 shadow rounded">
+    <h3 class="text-xl font-bold mb-3">Top Videos</h3>
+
+    <img src="https://via.placeholder.com/300x200" class="w-full rounded">
+
+    <p class="mt-2 text-sm text-gray-600">
+      Yogi Adityanath will perform in Dhurandhar 3 
+    </p>
+
+    <img src="https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2026/03/yogi-adityanath-1773892481.webp"
+         class="w-full mt-3 rounded">
+  </div>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  © 2026 News UI | Designed by You 🚀
+</footer>
+
+</body>
+</html>
